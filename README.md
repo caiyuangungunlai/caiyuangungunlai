@@ -32,6 +32,9 @@ AI 一人公司（OPC）实践者，正在把自己建成一个不依赖单一�
 - **[Crypto × AI 工作流](https://github.com/caiyuangungunlai/crypto-ai-workflows)** — 加密内容工作流与风控框架。不荐币，不承诺收益。
 - **[WHITE SPACE｜白泽数字世界](https://github.com/caiyuangungunlai/white-space)** — AI 时代个人数字空间的长期构想与开源占位：先以服务验证需求，再决定是否开发。
 
+
+- **BAIZE Directory｜白泽垂直目录站** https://github.com/caiyuangungunlai/baize-directory — 窄垂类严选目录：真实评测、alternatives替代页、sitemap/llms.txt、联盟披露与Sponsored推广位，零配置生成静态站。
+
 ## 写作
 
 - **[writing](https://github.com/caiyuangungunlai/writing)** — OPC 日记与思考：真实工作流，数字只用核实过的。
@@ -51,3 +54,5 @@ AI 一人公司（OPC）实践者，正在把自己建成一个不依赖单一�
 
 - [BAIZE Affiliate System](https://github.com/caiyuangungunlai/baize-affiliate) 出海联盟选品评分
 - [出海联盟赚钱机会](https://github.com/caiyuangungunlai/writing/blob/main/articles/2026-12-22-baize-affiliate.md)
+
+- 《目录站是什么：2026年还能不能做，怎么赚钱》 https://github.com/caiyuangungunlai/writing/blob/main/articles/2026-12-22-baize-directory.md
