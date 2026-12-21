@@ -48,3 +48,6 @@ AI 一人公司（OPC）实践者，正在把自己建成一个不依赖单一�
 ## 联系
 
 产品与诊断：[afdian.com/a/opcbaize](https://afdian.com/a/opcbaize)；其他事项可先通过 GitHub Issues 留言。
+
+- [BAIZE Affiliate System](https://github.com/caiyuangungunlai/baize-affiliate) 出海联盟选品评分
+- [出海联盟赚钱机会](https://github.com/caiyuangungunlai/writing/blob/main/articles/2026-12-22-baize-affiliate.md)
