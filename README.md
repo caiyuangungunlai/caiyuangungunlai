@@ -21,6 +21,8 @@ AI 一人公司（OPC）实践者，正在把自己建成一个不依赖单一�
 
 - **[BAIZE GEO System｜白泽生成式引擎优化系统](https://github.com/caiyuangungunlai/baize-geo)** — 让 ChatGPT / Perplexity / Claude / 豆包等 AI 答案引用你，而不是只争搜索排名。能直接运行：10 项 100 分审计、生成 llms.txt / robots.txt / Schema、引用监测提示词，零配置开源。四层打法：可抓取→可理解→可引用→可监测。付费卖诊断与代部署（[爱发电](https://afdian.com/a/opcbaize) ¥99/¥499），不承诺引用、排名与收入。与 Global Growth（找买家）、TG INDEX（站内搜索与推荐位）分工不同：GEO 管「被 AI 发现」这一段。
 
+- **[BAIZE Short Drama Commerce｜白泽短剧带货系统](https://github.com/caiyuangungunlai/baize-short-drama-commerce)** — AI 短剧带货的合规工具：选品评分（客单 9.9–39 元、近 1–3 天起势、佣金优先）、原创脚本骨架（3 秒钩子→冲突→反转→商品自然出现）、合规词检查、ROI 假设测算、网页版，零配置可直接运行。学公开教程的通用方法，不搬运他人视频/台词、不仿冒真人、不夸大功效，收益数字为他人自报未核验，不承诺爆款与收入；付费卖选品诊断与陪跑（[爱发电](https://afdian.com/a/opcbaize) ¥99/¥499）。
+
 ## 代表作（真实数据，不编造）
 
 - **[Global Intelligence Agent](https://github.com/caiyuangungunlai/global-intelligence-agent)** — AI×Web3 情报自动化系统：5 个官方信息源（OpenAI / DeepMind / 以太坊基金会 / Arbitrum / GitHub Changelog）自动采集、去重、分类，生成中英文双语简报，每条保留原文链接。MVP 已跑通，25 条简报样例在仓库里。
@@ -36,6 +38,7 @@ AI 一人公司（OPC）实践者，正在把自己建成一个不依赖单一�
 - **《白泽的全球商业增长之路：先做服务，再长出系统与网络》** — [阅读文章](https://github.com/caiyuangungunlai/writing/blob/main/articles/2026-12-21-baize-global-growth.md)：全球 B2B 增长方向收敛——先卖服务验证付费，再长出买家开发系统与网络；配套能直接用的产品见上方 baize-global-growth。
 - **《不做又一个搜索机器人：白泽全球资源索引的启动逻辑》** — [阅读文章](https://github.com/caiyuangungunlai/writing/blob/main/articles/2026-12-21-baize-tg-index.md)：Telegram 搜索机器人赚钱机会拆解——质疑未核验的“1000 人月入 2000 美元”，拆流量、广告与推广变现逻辑，再落成合规的垂直资源索引；配套产品见上方 baize-tg-index。
 - **《GEO最新系统：让AI答案引用你，而不是只争搜索排名》** — [阅读文章](https://github.com/caiyuangungunlai/writing/blob/main/articles/2026-12-22-baize-geo.md)：GEO 项目介绍与四层打法，以及它和 Global Growth、TG INDEX、GIA、OPC 工作流包、WHITE SPACE 的区别——GEO 管「被 AI 发现」，其余项目管获客、成交、情报与沉淀；配套能直接用的产品见上方 baize-geo。
+- **《AI短剧带货：先选品，再写剧，最后才谈爆款》** — [阅读文章](https://github.com/caiyuangungunlai/writing/blob/main/articles/2026-12-22-baize-short-drama-commerce.md)：拆短剧带货的选品四看与合规制作法——对标即选品、模板换品、客单与佣金逻辑，质疑未核验的 GMV 晒单；配套能直接用的产品见上方 baize-short-drama-commerce。
 - **《从平台型个人 IP 到个人数字商业体》** — [阅读文章](https://github.com/caiyuangungunlai/writing/blob/main/articles/2026-12-19-personal-digital-business.md)：为什么未来真正有价值的不是粉丝数，而是持续触达客户、建立信任和完成交易的能力。
 
 ## 原则
