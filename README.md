@@ -19,6 +19,8 @@ AI 一人公司（OPC）实践者，正在把自己建成一个不依赖单一�
 - **[BAIZE Global Growth｜白泽全球商业增长](https://github.com/caiyuangungunlai/baize-global-growth)** — AI 驱动的全球 B2B 商业增长：帮有产品与供应链的中国企业找海外买家。仓库内 BAIZE Global Buyer Engine 可直接运行：市场评分、买家画像与清单模板、开发信草稿、CRM 跟进表、佣金测算；网页版免费/付费分层，付费经[爱发电](https://afdian.com/a/opcbaize)解锁。不编造买家、不自动发信、不承诺订单，卖的是核验、执行跟进与判断。
 - **[BAIZE TG INDEX｜白泽全球资源索引](https://github.com/caiyuangungunlai/baize-tg-index)** — 项目001，**机器人已上线：[@BaizeGlobalIndexBot](https://t.me/BaizeGlobalIndexBot)**，打开就能搜索、免费提交收录、买付费推荐位。AI + Web3 + 全球商业综合资源索引，Telegram Bot + 网页版 + 自有目录；资源提交自动校验入队、种子定期核验、广告到期自动下线，人工只做审核与付款核验。用户主动提交 + 授权确认 + 人工审核，不抓全站、不做社工库、不索引未经授权的版权资源。
 
+- **[BAIZE GEO System｜白泽生成式引擎优化系统](https://github.com/caiyuangungunlai/baize-geo)** — 让 ChatGPT / Perplexity / Claude / 豆包等 AI 答案引用你，而不是只争搜索排名。能直接运行：10 项 100 分审计、生成 llms.txt / robots.txt / Schema、引用监测提示词，零配置开源。四层打法：可抓取→可理解→可引用→可监测。付费卖诊断与代部署（[爱发电](https://afdian.com/a/opcbaize) ¥99/¥499），不承诺引用、排名与收入。与 Global Growth（找买家）、TG INDEX（站内搜索与推荐位）分工不同：GEO 管「被 AI 发现」这一段。
+
 ## 代表作（真实数据，不编造）
 
 - **[Global Intelligence Agent](https://github.com/caiyuangungunlai/global-intelligence-agent)** — AI×Web3 情报自动化系统：5 个官方信息源（OpenAI / DeepMind / 以太坊基金会 / Arbitrum / GitHub Changelog）自动采集、去重、分类，生成中英文双语简报，每条保留原文链接。MVP 已跑通，25 条简报样例在仓库里。
@@ -33,6 +35,7 @@ AI 一人公司（OPC）实践者，正在把自己建成一个不依赖单一�
 - **[writing](https://github.com/caiyuangungunlai/writing)** — OPC 日记与思考：真实工作流，数字只用核实过的。
 - **《白泽的全球商业增长之路：先做服务，再长出系统与网络》** — [阅读文章](https://github.com/caiyuangungunlai/writing/blob/main/articles/2026-12-21-baize-global-growth.md)：全球 B2B 增长方向收敛——先卖服务验证付费，再长出买家开发系统与网络；配套能直接用的产品见上方 baize-global-growth。
 - **《不做又一个搜索机器人：白泽全球资源索引的启动逻辑》** — [阅读文章](https://github.com/caiyuangungunlai/writing/blob/main/articles/2026-12-21-baize-tg-index.md)：Telegram 搜索机器人赚钱机会拆解——质疑未核验的“1000 人月入 2000 美元”，拆流量、广告与推广变现逻辑，再落成合规的垂直资源索引；配套产品见上方 baize-tg-index。
+- **《GEO最新系统：让AI答案引用你，而不是只争搜索排名》** — [阅读文章](https://github.com/caiyuangungunlai/writing/blob/main/articles/2026-12-22-baize-geo.md)：GEO 项目介绍与四层打法，以及它和 Global Growth、TG INDEX、GIA、OPC 工作流包、WHITE SPACE 的区别——GEO 管「被 AI 发现」，其余项目管获客、成交、情报与沉淀；配套能直接用的产品见上方 baize-geo。
 - **《从平台型个人 IP 到个人数字商业体》** — [阅读文章](https://github.com/caiyuangungunlai/writing/blob/main/articles/2026-12-19-personal-digital-business.md)：为什么未来真正有价值的不是粉丝数，而是持续触达客户、建立信任和完成交易的能力。
 
 ## 原则
