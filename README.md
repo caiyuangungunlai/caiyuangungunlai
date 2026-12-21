@@ -17,7 +17,7 @@ AI 一人公司（OPC）实践者，正在把自己建成一个不依赖单一�
 赚钱机会不只写文章，也做成能跑的产品；文章讲逻辑与边界，仓库交付工具与服务入口。不承诺收入与订单。
 
 - **[BAIZE Global Growth｜白泽全球商业增长](https://github.com/caiyuangungunlai/baize-global-growth)** — AI 驱动的全球 B2B 商业增长：帮有产品与供应链的中国企业找海外买家。仓库内 BAIZE Global Buyer Engine 可直接运行：市场评分、买家画像与清单模板、开发信草稿、CRM 跟进表、佣金测算；网页版免费/付费分层，付费经[爱发电](https://afdian.com/a/opcbaize)解锁。不编造买家、不自动发信、不承诺订单，卖的是核验、执行跟进与判断。
-- **[BAIZE TG INDEX｜白泽全球资源索引](https://github.com/caiyuangungunlai/baize-tg-index)** — 项目001：AI + Web3 + 全球商业综合资源索引，Telegram Bot + 网页版 + 自有目录。搜索、分类、提交、人工审核、Sponsored 推广位与统计可直接运行；用户主动提交 + 授权确认 + 人工审核，不抓全站、不做社工库、不索引未经授权的版权资源。
+- **[BAIZE TG INDEX｜白泽全球资源索引](https://github.com/caiyuangungunlai/baize-tg-index)** — 项目001，**机器人已上线：[@BaizeGlobalIndexBot](https://t.me/BaizeGlobalIndexBot)**，打开就能搜索、免费提交收录、买付费推荐位。AI + Web3 + 全球商业综合资源索引，Telegram Bot + 网页版 + 自有目录；资源提交自动校验入队、种子定期核验、广告到期自动下线，人工只做审核与付款核验。用户主动提交 + 授权确认 + 人工审核，不抓全站、不做社工库、不索引未经授权的版权资源。
 
 ## 代表作（真实数据，不编造）
 
