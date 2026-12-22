@@ -25,6 +25,7 @@ AI 一人公司（OPC）实践者，正在把自己建成一个不依赖单一�
 
 - **[BAIZE Affiliate System｜白泽出海联盟系统](https://github.com/caiyuangungunlai/baize-affiliate)** — 出海联盟选品评分、收益假设测算与30天执行计划，零配置可直接运行。收益数字为他人自报未核验，不承诺收入；先核验居住地、账号与收款资格再注册。
 - **[BAIZE Directory｜白泽垂直目录站](https://github.com/caiyuangungunlai/baize-directory)** — 窄垂类严选目录：分类搜索、真实评测、alternatives替代页、sitemap/robots/llms.txt/Schema，推广位标Sponsored、联盟链接披露，零配置生成静态站。
+- **[BAIZE ARBITRAGE｜全球套利机会雷达](https://github.com/caiyuangungunlai/baize-arbitrage)** — 不预测涨跌，寻找定价偏差：跨交易所资金费率差扫描、扣手续费滑点后的净收益计算、100分机会评分，零配置可直接运行，离线模拟数据可跑通。研究工具非投资建议，不自动下单、不承诺收益；付费诊断见[爱发电](https://afdian.com/a/opcbaize)。
 
 ## 代表作（真实数据，不编造）
 
@@ -44,6 +45,7 @@ AI 一人公司（OPC）实践者，正在把自己建成一个不依赖单一�
 - **《AI短剧带货：先选品，再写剧，最后才谈爆款》** — [阅读文章](https://github.com/caiyuangungunlai/writing/blob/main/articles/2026-12-22-baize-short-drama-commerce.md)：拆短剧带货的选品四看与合规制作法——对标即选品、模板换品、客单与佣金逻辑，质疑未核验的 GMV 晒单；配套能直接用的产品见上方 baize-short-drama-commerce。
 - **《出海联盟赚钱机会》** — [阅读文章](https://github.com/caiyuangungunlai/writing/blob/main/articles/2026-12-22-baize-affiliate.md)：拆海外联盟推广的选品、内容与佣金逻辑，收益为他人自报未核验；配套能直接用的产品见上方 baize-affiliate。
 - **《目录站是什么：2026年还能不能做，怎么赚钱》** — [阅读文章](https://github.com/caiyuangungunlai/writing/blob/main/articles/2026-12-22-baize-directory.md)：窄垂类目录站的流量与变现逻辑，先联盟佣金验证再卖推广位；配套能直接用的产品见上方 baize-directory。
+- **《BAIZE ARBITRAGE：不预测涨跌，寻找全球市场定价偏差》** — [阅读文章](https://github.com/caiyuangungunlai/writing/blob/main/articles/2026-12-22-baize-arbitrage.md)：七类套利机会、资金费率差优先、净收益与评分体系、五道风险门与情报订阅商业化，数字均为假设或他人自报未核验；配套能直接用的产品见上方 baize-arbitrage。
 - **《从平台型个人 IP 到个人数字商业体》** — [阅读文章](https://github.com/caiyuangungunlai/writing/blob/main/articles/2026-12-19-personal-digital-business.md)：为什么未来真正有价值的不是粉丝数，而是持续触达客户、建立信任和完成交易的能力。
 
 ## 原则
