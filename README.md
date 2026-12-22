@@ -23,6 +23,9 @@ AI 一人公司（OPC）实践者，正在把自己建成一个不依赖单一�
 
 - **[BAIZE Short Drama Commerce｜白泽短剧带货系统](https://github.com/caiyuangungunlai/baize-short-drama-commerce)** — AI 短剧带货的合规工具：选品评分（客单 9.9–39 元、近 1–3 天起势、佣金优先）、原创脚本骨架（3 秒钩子→冲突→反转→商品自然出现）、合规词检查、ROI 假设测算、网页版，零配置可直接运行。学公开教程的通用方法，不搬运他人视频/台词、不仿冒真人、不夸大功效，收益数字为他人自报未核验，不承诺爆款与收入；付费卖选品诊断与陪跑（[爱发电](https://afdian.com/a/opcbaize) ¥99/¥499）。
 
+- **[BAIZE Affiliate System｜白泽出海联盟系统](https://github.com/caiyuangungunlai/baize-affiliate)** — 出海联盟选品评分、收益假设测算与30天执行计划，零配置可直接运行。收益数字为他人自报未核验，不承诺收入；先核验居住地、账号与收款资格再注册。
+- **[BAIZE Directory｜白泽垂直目录站](https://github.com/caiyuangungunlai/baize-directory)** — 窄垂类严选目录：分类搜索、真实评测、alternatives替代页、sitemap/robots/llms.txt/Schema，推广位标Sponsored、联盟链接披露，零配置生成静态站。
+
 ## 代表作（真实数据，不编造）
 
 - **[Global Intelligence Agent](https://github.com/caiyuangungunlai/global-intelligence-agent)** — AI×Web3 情报自动化系统：5 个官方信息源（OpenAI / DeepMind / 以太坊基金会 / Arbitrum / GitHub Changelog）自动采集、去重、分类，生成中英文双语简报，每条保留原文链接。MVP 已跑通，25 条简报样例在仓库里。
@@ -32,9 +35,6 @@ AI 一人公司（OPC）实践者，正在把自己建成一个不依赖单一�
 - **[Crypto × AI 工作流](https://github.com/caiyuangungunlai/crypto-ai-workflows)** — 加密内容工作流与风控框架。不荐币，不承诺收益。
 - **[WHITE SPACE｜白泽数字世界](https://github.com/caiyuangungunlai/white-space)** — AI 时代个人数字空间的长期构想与开源占位：先以服务验证需求，再决定是否开发。
 
-
-- **BAIZE Directory｜白泽垂直目录站** https://github.com/caiyuangungunlai/baize-directory — 窄垂类严选目录：真实评测、alternatives替代页、sitemap/llms.txt、联盟披露与Sponsored推广位，零配置生成静态站。
-
 ## 写作
 
 - **[writing](https://github.com/caiyuangungunlai/writing)** — OPC 日记与思考：真实工作流，数字只用核实过的。
@@ -42,6 +42,8 @@ AI 一人公司（OPC）实践者，正在把自己建成一个不依赖单一�
 - **《不做又一个搜索机器人：白泽全球资源索引的启动逻辑》** — [阅读文章](https://github.com/caiyuangungunlai/writing/blob/main/articles/2026-12-21-baize-tg-index.md)：Telegram 搜索机器人赚钱机会拆解——质疑未核验的“1000 人月入 2000 美元”，拆流量、广告与推广变现逻辑，再落成合规的垂直资源索引；配套产品见上方 baize-tg-index。
 - **《GEO最新系统：让AI答案引用你，而不是只争搜索排名》** — [阅读文章](https://github.com/caiyuangungunlai/writing/blob/main/articles/2026-12-22-baize-geo.md)：GEO 项目介绍与四层打法，以及它和 Global Growth、TG INDEX、GIA、OPC 工作流包、WHITE SPACE 的区别——GEO 管「被 AI 发现」，其余项目管获客、成交、情报与沉淀；配套能直接用的产品见上方 baize-geo。
 - **《AI短剧带货：先选品，再写剧，最后才谈爆款》** — [阅读文章](https://github.com/caiyuangungunlai/writing/blob/main/articles/2026-12-22-baize-short-drama-commerce.md)：拆短剧带货的选品四看与合规制作法——对标即选品、模板换品、客单与佣金逻辑，质疑未核验的 GMV 晒单；配套能直接用的产品见上方 baize-short-drama-commerce。
+- **《出海联盟赚钱机会》** — [阅读文章](https://github.com/caiyuangungunlai/writing/blob/main/articles/2026-12-22-baize-affiliate.md)：拆海外联盟推广的选品、内容与佣金逻辑，收益为他人自报未核验；配套能直接用的产品见上方 baize-affiliate。
+- **《目录站是什么：2026年还能不能做，怎么赚钱》** — [阅读文章](https://github.com/caiyuangungunlai/writing/blob/main/articles/2026-12-22-baize-directory.md)：窄垂类目录站的流量与变现逻辑，先联盟佣金验证再卖推广位；配套能直接用的产品见上方 baize-directory。
 - **《从平台型个人 IP 到个人数字商业体》** — [阅读文章](https://github.com/caiyuangungunlai/writing/blob/main/articles/2026-12-19-personal-digital-business.md)：为什么未来真正有价值的不是粉丝数，而是持续触达客户、建立信任和完成交易的能力。
 
 ## 原则
@@ -51,8 +53,3 @@ AI 一人公司（OPC）实践者，正在把自己建成一个不依赖单一�
 ## 联系
 
 产品与诊断：[afdian.com/a/opcbaize](https://afdian.com/a/opcbaize)；其他事项可先通过 GitHub Issues 留言。
-
-- [BAIZE Affiliate System](https://github.com/caiyuangungunlai/baize-affiliate) 出海联盟选品评分
-- [出海联盟赚钱机会](https://github.com/caiyuangungunlai/writing/blob/main/articles/2026-12-22-baize-affiliate.md)
-
-- 《目录站是什么：2026年还能不能做，怎么赚钱》 https://github.com/caiyuangungunlai/writing/blob/main/articles/2026-12-22-baize-directory.md
