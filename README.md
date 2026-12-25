@@ -6,13 +6,13 @@ AI 一人公司（OPC）实践者，正在把自己建成一个不依赖单一�
 
 这里是我的资产账本：代码、产品、写作、案例，每一次提交都是定投。拒绝白嫖，明码标价，只讲真话，不承诺收入。
 
-## 在卖的产品与服务
+## 免费开放
 
-能直接付费的都在这里，统一走[爱发电](https://afdian.com/a/opcbaize)（只需付 1 个月，不要多付；交付文件可下载保存）。
+免费开放使用。觉得有用可随意打赏支持：[爱发电 opcbaize](https://afdian.com/a/opcbaize)（打赏自愿，不设收费档）。先沉淀积累、做背书，项目本身未验证前不收费。
 
-- **《OPC 一人公司 AI 工作流包》¥99** — 一个人 + AI 同时跑多条内容线与产品线的真实工作流、模板与踩坑复盘。预售规则公开：14 天内满 30 人做完整版，10–29 人做精简册，不满 10 人全额退款。
-- **AI 一人公司一对一诊断 ¥499** — 试运行价。付款后填 8 题问卷预约，含诊断报告与 30 天行动表。不做投资建议和医疗咨询。
-- **各项目的付费层** — 下方 BAIZE 系列工具免费开源，付费卖的是诊断、代部署、推荐位与陪跑（¥99/¥499 档），不卖工具本身，不承诺收入与订单。TG 推荐位在机器人里下单：[@BaizeGlobalIndexBot](https://t.me/BaizeGlobalIndexBot)。
+- **《OPC 一人公司 AI 工作流包》** — 一个人 + AI 同时跑多条内容线与产品线的真实工作流、模板与踩坑复盘，免费开放积累中。
+- **AI 一人公司一对一诊断** — 免费开放交流，不做投资建议和医疗咨询。
+- **各项目** — 下方 BAIZE 系列工具全部免费开源，不设付费层，不承诺收入与订单。
 
 ## 项目（文章 + 能直接用的产品）
 
@@ -20,8 +20,8 @@ AI 一人公司（OPC）实践者，正在把自己建成一个不依赖单一�
 
 赚钱机会不只写文章，也做成能跑的产品；文章讲逻辑与边界，仓库交付工具与服务入口。每个项目一条，对应文章在下方写作区。
 
-- **[BAIZE Global Growth｜白泽全球商业增长](https://github.com/caiyuangungunlai/baize-global-growth)** — 帮有产品与供应链的中国企业找海外买家。Buyer Engine 可直接运行：市场评分、买家画像与清单模板、开发信草稿、CRM 跟进表、佣金测算；网页版免费/付费分层。不编造买家、不自动发信，卖的是核验、执行跟进与判断。
-- **[BAIZE TG INDEX｜白泽全球资源索引](https://github.com/caiyuangungunlai/baize-tg-index)** — **机器人已上线：[@BaizeGlobalIndexBot](https://t.me/BaizeGlobalIndexBot)**，打开就能搜索、免费提交收录、买付费推荐位。用户主动提交 + 授权确认 + 人工审核，不抓全站、不做社工库。
+- **[BAIZE Global Growth｜白泽全球商业增长](https://github.com/caiyuangungunlai/baize-global-growth)** — 帮有产品与供应链的中国企业找海外买家。Buyer Engine 可直接运行：市场评分、买家画像与清单模板、开发信草稿、CRM 跟进表、佣金测算；网页版免费开放。不编造买家、不自动发信，重在核验、执行跟进与判断。
+- **[BAIZE TG INDEX｜白泽全球资源索引](https://github.com/caiyuangungunlai/baize-tg-index)** — **机器人已上线：[@BaizeGlobalIndexBot](https://t.me/BaizeGlobalIndexBot)**，打开就能搜索、免费提交收录、免费提交收录。用户主动提交 + 授权确认 + 人工审核，不抓全站、不做社工库。
 - **[BAIZE GEO System｜白泽生成式引擎优化](https://github.com/caiyuangungunlai/baize-geo)** — 让 AI 答案引用你。10 项 100 分审计、生成 llms.txt / robots.txt / Schema、引用监测，零配置开源。四层：可抓取→可理解→可引用→可监测。不承诺引用、排名与收入。
 - **[BAIZE Short Drama Commerce｜白泽短剧带货](https://github.com/caiyuangungunlai/baize-short-drama-commerce)** — 选品评分、原创脚本骨架、合规词检查、ROI 假设测算、网页版。不搬运他人视频/台词、不仿冒真人、不夸大功效，不承诺爆款与收入。
 - **[BAIZE Affiliate｜白泽出海联盟](https://github.com/caiyuangungunlai/baize-affiliate)** — 出海联盟选品评分、收益假设测算与 30 天执行计划。收益数字为他人自报未核验，先核验居住地、账号与收款资格再注册。
@@ -34,7 +34,6 @@ AI 一人公司（OPC）实践者，正在把自己建成一个不依赖单一�
 - **[Global Intelligence Agent](https://github.com/caiyuangungunlai/global-intelligence-agent)** — AI×Web3 情报自动化：5 个官方信息源自动采集、去重、分类，中英文双语简报保留原文链接。MVP 已跑通。
 - **[抖音兴趣卡](https://github.com/caiyuangungunlai/douyin-interest-cards)** — 针灸寻穴、星座星盘 2 张兴趣卡已上线抖音。
 - **[传统文化视频管线](https://github.com/caiyuangungunlai/traditional-culture-video-pipeline)** — 程序化渲染 1080×1920 竖屏视频：《人纪》《天纪》《周易》等多系列，Acu361 精确穴位数据（CC BY-SA）。
-- **[OPC AI 工作流](https://github.com/caiyuangungunlai/opc-ai-workflow)** — 一人公司 AI 工作流包的开源部分：排期表、检查清单、真实踩坑。付费完整版见上方 ¥99 工作流包。
 - **[Crypto × AI 工作流](https://github.com/caiyuangungunlai/crypto-ai-workflows)** — 加密内容工作流与风控框架。不荐币，不承诺收益。
 - **[WHITE SPACE｜白泽数字世界](https://github.com/caiyuangungunlai/white-space)** — AI 时代个人数字空间的长期构想与开源占位：先以服务验证需求，再决定是否开发。
 
