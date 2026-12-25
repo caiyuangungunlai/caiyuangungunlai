@@ -16,6 +16,8 @@ AI 一人公司（OPC）实践者，正在把自己建成一个不依赖单一�
 
 ## 项目（文章 + 能直接用的产品）
 
+- [BAIZE GEO ATLAS｜《地纪》全球地理智慧平台](https://github.com/caiyuangungunlai/baize-geo-atlas) — 天地山川与全球文明，十二卷六十章+全球地理知识工程
+
 赚钱机会不只写文章，也做成能跑的产品；文章讲逻辑与边界，仓库交付工具与服务入口。每个项目一条，对应文章在下方写作区。
 
 - **[BAIZE Global Growth｜白泽全球商业增长](https://github.com/caiyuangungunlai/baize-global-growth)** — 帮有产品与供应链的中国企业找海外买家。Buyer Engine 可直接运行：市场评分、买家画像与清单模板、开发信草稿、CRM 跟进表、佣金测算；网页版免费/付费分层。不编造买家、不自动发信，卖的是核验、执行跟进与判断。
