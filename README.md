@@ -16,7 +16,7 @@ AI 一人公司（OPC）实践者，正在把自己建成一个不依赖单一�
 
 ## 项目（文章 + 能直接用的产品）
 
-- [BAIZE GEO ATLAS｜《地纪》全球地理智慧平台](https://github.com/caiyuangungunlai/baize-geo-atlas) — 天地山川与全球文明，十二卷六十章+全球地理知识工程
+- **[BAIZE GEO ATLAS｜《地纪》全球地理智慧平台](https://github.com/caiyuangungunlai/baize-geo-atlas)** — 天地山川与全球文明，十二卷六十章+全球地理知识工程；在线地图（手机可打开）：[caiyuangungunlai.github.io/baize-geo-atlas](https://caiyuangungunlai.github.io/baize-geo-atlas/frontend/atlas/)
 
 赚钱机会不只写文章，也做成能跑的产品；文章讲逻辑与边界，仓库交付工具与服务入口。每个项目一条，对应文章在下方写作区。
 
